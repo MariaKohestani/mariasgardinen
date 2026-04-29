@@ -1,0 +1,131 @@
+:root {
+  --primary: #7a2e1f;
+  --secondary: #d9a441;
+  --bg: #fff9f2;
+  --text: #2a211d;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.hero {
+  position: relative;
+  min-height: 90vh;
+  background: url('https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  color: #fff;
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(0,0,0,.55), rgba(122,46,31,.55));
+}
+nav, .hero-text {
+  position: relative;
+  z-index: 1;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+nav h1 {
+  font-family: 'Playfair Display', serif;
+  margin: 0;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+nav a { color: #fff; text-decoration: none; }
+.hero-text {
+  max-width: 680px;
+  padding: 8rem 2rem;
+}
+.hero-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  margin: .5rem 0;
+}
+.tag {
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #ffd89d;
+}
+.btn {
+  background: var(--secondary);
+  color: #2b1d12;
+  padding: .8rem 1.2rem;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 700;
+  display: inline-block;
+}
+
+main { padding: 2rem; }
+.card-section, .gallery-section, .table-section {
+  max-width: 1100px;
+  margin: 0 auto 2rem;
+  background: #fff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  margin-top: 0;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+.dish-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.dish-card h4 { margin-bottom: .4rem; }
+
+.table-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: .9rem;
+}
+label {
+  display: flex;
+  flex-direction: column;
+  font-size: .9rem;
+  gap: .4rem;
+}
+input, button {
+  border: 1px solid #d6c8bc;
+  padding: .7rem;
+  border-radius: 8px;
+  font: inherit;
+}
+button {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+.success {
+  margin-top: .8rem;
+  font-weight: 600;
+  color: #1f6a2f;
+}
+footer {
+  text-align: center;
+  padding: 1rem;
+}
