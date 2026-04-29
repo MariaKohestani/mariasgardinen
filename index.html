@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stern von Kabul – Afghanisches Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="overlay"></div>
+    <nav>
+      <h1>Stern von Kabul</h1>
+      <ul>
+        <li><a href="#ueber">Über uns</a></li>
+        <li><a href="#galerie">Speisen</a></li>
+        <li><a href="#reservierung">Reservierung</a></li>
+      </ul>
+    </nav>
+    <section class="hero-text">
+      <p class="tag">Tradition & Gastfreundschaft</p>
+      <h2>Willkommen im Herzen der afghanischen Küche</h2>
+      <p>
+        Entdecke authentische Aromen aus Kabul: zarte Gewürze, frisch gebackenes Brot,
+        saftige Grillgerichte und hausgemachte Spezialitäten, die wie Zuhause schmecken.
+      </p>
+      <a href="#reservierung" class="btn">Jetzt Tisch buchen</a>
+    </section>
+  </header>
+
+  <main>
+    <section id="ueber" class="card-section">
+      <h3>Ein Ort voller Wärme</h3>
+      <p>
+        Unser Restaurant verbindet die Seele Afghanistans mit modernem Ambiente.
+        Ob Familienessen, romantischer Abend oder Treffen mit Freunden – wir servieren
+        Gerichte mit Liebe, Tradition und hochwertigen Zutaten.
+      </p>
+    </section>
+
+    <section id="galerie" class="gallery-section">
+      <h3>Unsere Speisen</h3>
+      <div class="gallery">
+        <article class="dish-card">
+          <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1200&q=80" alt="Kabuli Palaw mit Rosinen und Karotten" />
+          <h4>Kabuli Palaw</h4>
+          <p>Duftender Reis mit Lamm, Rosinen, Karotten und Mandeln.</p>
+        </article>
+        <article class="dish-card">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80" alt="Gegrillte afghanische Spieße" />
+          <h4>Afghan Kebab</h4>
+          <p>Saftige Fleischspieße vom Holzkohlegrill mit frischen Kräutern.</p>
+        </article>
+        <article class="dish-card">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=80" alt="Mantoo Teigtaschen" />
+          <h4>Mantoo</h4>
+          <p>Gedämpfte Teigtaschen mit Hackfleischfüllung und Joghurtsauce.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="reservierung" class="table-section">
+      <h3>OneTable – Reserviere deinen Tisch</h3>
+      <p>Fülle das Formular aus und wir bestätigen deine Reservierung schnellstmöglich.</p>
+      <form id="tableForm" class="table-form">
+        <label>
+          Name
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          E-Mail
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          Datum
+          <input type="date" name="date" required />
+        </label>
+        <label>
+          Uhrzeit
+          <input type="time" name="time" required />
+        </label>
+        <label>
+          Personen
+          <input type="number" name="guests" min="1" max="12" required />
+        </label>
+        <button type="submit">Reservierung senden</button>
+      </form>
+      <p id="successMessage" class="success" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Stern von Kabul · Afghanisches Restaurant</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
